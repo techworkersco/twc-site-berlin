@@ -29,7 +29,7 @@
     >
   </div>
   <div class="social-links">
-    <form name="subscribe-v2" class="join-form" method="POST" action="/welcome" data-netlify="true" netlify-honeypot="bot-field">
+    <form name="subscribe-v2" class="join-form" method="POST" action="/welcome" data-netlify="true" data-netlify-recaptcha="true" netlify-honeypot="bot-field">
   <label style="display: none;">
     Don’t fill this out if you’re human: <input name="bot-field" />
   </label>
@@ -101,7 +101,7 @@
         />
       </div>
 
-
+      <div data-netlify-recaptcha="true"></div>
       <button class="subscribe-button" type="submit">
         {% t connect.subscribe %}
       </button>
